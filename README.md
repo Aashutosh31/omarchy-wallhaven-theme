@@ -29,7 +29,7 @@ Then pick **Wallhaven** in the theme switcher.
 - `shell.toml` — bar, popup, menu, lock and image-picker tokens
 - `btop.theme` — resource monitor skin
 - `icons.theme` — icon theme selection
-- `backgrounds/wallhaven.png` — the theme wallpaper
+- `backgrounds/` — four wallpapers: the original Wallhaven artwork plus three original AI-generated scenes
 - `preview.webp` — switcher thumbnail
 
 Terminal configs and Lua files are intentionally not shipped: Omarchy generates
@@ -42,7 +42,8 @@ were generated with [Aether](https://github.com/omacom/aether) 4.33.
 
 ## Credits
 
-- Background: a reworked version of artwork by **rmradev**, collected from [michaelScopic/Wallpapers](https://github.com/michaelScopic/Wallpapers) — see [CREDITS.md](CREDITS.md).
+- `wallhaven.png` — a reworked version of artwork by **rmradev**, collected from [michaelScopic/Wallpapers](https://github.com/michaelScopic/Wallpapers).
+- The other three backgrounds are original AI-generated artwork by Aashutosh31.
 - Theme generation: [Aether](https://github.com/omacom/aether).
 
 ## License
