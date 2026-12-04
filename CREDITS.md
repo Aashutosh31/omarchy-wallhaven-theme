@@ -12,11 +12,13 @@ It is included here only as theme artwork, with attribution. If you are the
 rights holder and would like the image removed or credited differently, please
 open an issue and it will be handled promptly.
 
-The other three backgrounds — `Blood Moon Over the Lava Fortress.png`,
-`Neon Twilight Mountain Waterfall.png`, and
-`Sunrise Watchtower Waterfall Valley.png` — are original artwork created by
-Aashutosh31 with ChatGPT and are released under the same MIT license as the
-theme files.
+The other three backgrounds — `z-blood-moon.png`, `z-neon-twilight.png`, and
+`z-sunrise-watchtower.png` — are original artwork created by Aashutosh31 with
+ChatGPT and are released under the same MIT license as the theme files.
+
+The `z-` prefix is deliberate: Omarchy sorts backgrounds alphabetically and uses
+the first one as the default, so this keeps `wallhaven.png` as the theme's
+default wallpaper in both `en_US.UTF-8` and `C` locales.
 
 ## Palette and base theme
 
