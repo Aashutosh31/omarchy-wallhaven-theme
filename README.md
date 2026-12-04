@@ -48,5 +48,6 @@ were generated with [Aether](https://github.com/omacom/aether) 4.33.
 
 ## License
 
-Theme files are MIT licensed. The wallpaper remains the property of its
-original author; see [CREDITS.md](CREDITS.md).
+Theme files and the three AI-generated backgrounds are MIT licensed.
+`wallhaven.png` remains the property of its original author; see
+[CREDITS.md](CREDITS.md).
