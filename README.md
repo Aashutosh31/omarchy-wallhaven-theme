@@ -42,7 +42,7 @@ were generated with [Aether](https://github.com/omacom/aether) 4.33.
 
 ## Credits
 
-- Background: an edited version of artwork by **rmradev** — see [CREDITS.md](CREDITS.md).
+- Background: a reworked version of artwork by **rmradev**, collected from [michaelScopic/Wallpapers](https://github.com/michaelScopic/Wallpapers) — see [CREDITS.md](CREDITS.md).
 - Theme generation: [Aether](https://github.com/omacom/aether).
 
 ## License
