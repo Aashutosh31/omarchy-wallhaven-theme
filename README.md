@@ -18,10 +18,15 @@ Then pick **Wallhaven** in the theme switcher.
 | Role | Color |
 | --- | --- |
 | Background | `#0B0924` |
-| Accent | `#9070AF` |
+| Accent | `#C65CE6` |
 | Foreground | `#FDC1D5` |
 | Bar text | `#F0A0FA` |
 | Muted | `#66666C` |
+
+The named hues are drawn from the artwork as well — the magenta ridges, the
+waterfall blues, and the warm lantern lights — so apps that colour-code by role
+(Folio's file kinds, terminal ANSI, btop) read as a combination of colours
+rather than one flat tone.
 
 ## What's inside
 
